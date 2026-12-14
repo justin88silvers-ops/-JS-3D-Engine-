@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aether Engine — WebGL 2 renderer</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="viewport" aria-label="Aether Engine real-time 3D scene"></canvas>
+
+    <aside class="hud" id="hud">
+      <header class="hud__brand">
+        <span class="hud__mark" aria-hidden="true">Æ</span>
+        <span class="hud__titles">
+          <h1>Aether Engine</h1>
+          <p>Forward PBR · WebGL 2</p>
+        </span>
+      </header>
+
+      <dl class="stats">
+        <div><dt>FPS</dt><dd id="stat-fps">—</dd></div>
+        <div><dt>Frame</dt><dd id="stat-frame">—</dd></div>
+        <div><dt>Draw calls</dt><dd id="stat-draws">—</dd></div>
+        <div><dt>Instances</dt><dd id="stat-instances">—</dd></div>
+        <div><dt>Triangles</dt><dd id="stat-triangles">—</dd></div>
+        <div><dt>Matrix updates</dt><dd id="stat-matrices">—</dd></div>
+      </dl>
+
+      <div class="toggles">
+        <button type="button" class="toggle" data-toggle="bloom" aria-pressed="true">Bloom</button>
+        <button type="button" class="toggle" data-toggle="shadows" aria-pressed="true">Shadows</button>
+        <button type="button" class="toggle" data-toggle="field" aria-pressed="true">Crystal field</button>
+        <button type="button" class="toggle" data-toggle="orbit" aria-pressed="true">Auto-orbit</button>
+      </div>
+    </aside>
+
+    <footer class="hint">
+      <span>Drag to orbit</span>
+      <span>Scroll to zoom</span>
+      <span id="backend-label">WebGL 2 renderer</span>
+    </footer>
+
+    <div class="error" id="error" hidden></div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "aether-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "High-performance WebGL 2 rendering engine: lazy scene graph, PBR + IBL, shadow maps, instanced rendering with culling and LOD, cinematic post-processing.",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  }
+}
